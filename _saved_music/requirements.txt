@@ -1,0 +1,9 @@
+Telethon==1.46.0
+tinytag==2.3.4
+winrt-Windows.Media.Control
+winrt-Windows.Foundation
+winrt-Windows.Foundation.Collections
+winrt-Windows.Storage.Streams
+ytmusicapi==1.12.5
+yt-dlp
+yt-dlp-ejs==0.9.0
